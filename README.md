@@ -153,3 +153,7 @@ Logs are preserved at `/var/log/healthmonitor/`. Remove manually if needed.
 
 Built by Samiul Alam · RHCSA / DevOps Engineer  
 Part of the Linux Job-Ready DevOps portfolio series.
+
+## Author
+
+Designed & developed by [samiulAsumel](https://github.com/samiulAsumel) · Built with Claude Code
